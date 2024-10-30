@@ -228,7 +228,7 @@ function(define_libcxx_sub target target_suffix extra_target_flags extra_libdir_
     set(target_flags -pthread)
   else()
     set(pic ON)
-    set(target_flags "")
+    set(target_flags -D_WASI_EMULATED_PTHREAD)
   endif()
   if(${target_suffix} MATCHES lto)
     set(pic OFF)
